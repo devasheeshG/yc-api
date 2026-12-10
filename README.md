@@ -176,8 +176,8 @@ Both SDKs are fully typed, support async, and wrap every endpoint. See [Python S
 
 API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 
-- Last updated: December 09, 2026 at 08:22 AM UTC
-- Companies: 6414
+- Last updated: December 10, 2026 at 11:55 AM UTC
+- Companies: 6415
 - Batches: 51
 - Industries: 59
 - Tags: 337
@@ -207,8 +207,8 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Winter 2026 | 197 | https://devasheeshg.github.io/yc-api/batches/winter-2026.json |
 | Spring 2026 | 192 | https://devasheeshg.github.io/yc-api/batches/spring-2026.json |
 | Fall 2025 | 146 | https://devasheeshg.github.io/yc-api/batches/fall-2025.json |
-| Summer 2025 | 167 | https://devasheeshg.github.io/yc-api/batches/summer-2025.json |
-| Winter 2025 | 164 | https://devasheeshg.github.io/yc-api/batches/winter-2025.json |
+| Summer 2025 | 168 | https://devasheeshg.github.io/yc-api/batches/summer-2025.json |
+| Winter 2025 | 165 | https://devasheeshg.github.io/yc-api/batches/winter-2025.json |
 | Spring 2025 | 143 | https://devasheeshg.github.io/yc-api/batches/spring-2025.json |
 | Fall 2024 | 94 | https://devasheeshg.github.io/yc-api/batches/fall-2024.json |
 | Summer 2024 | 247 | https://devasheeshg.github.io/yc-api/batches/summer-2024.json |
@@ -216,7 +216,7 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Summer 2023 | 219 | https://devasheeshg.github.io/yc-api/batches/summer-2023.json |
 | Winter 2023 | 274 | https://devasheeshg.github.io/yc-api/batches/winter-2023.json |
 | Summer 2022 | 233 | https://devasheeshg.github.io/yc-api/batches/summer-2022.json |
-| Winter 2022 | 398 | https://devasheeshg.github.io/yc-api/batches/winter-2022.json |
+| Winter 2022 | 397 | https://devasheeshg.github.io/yc-api/batches/winter-2022.json |
 | Summer 2021 | 390 | https://devasheeshg.github.io/yc-api/batches/summer-2021.json |
 | Winter 2021 | 334 | https://devasheeshg.github.io/yc-api/batches/winter-2021.json |
 | Summer 2020 | 209 | https://devasheeshg.github.io/yc-api/batches/summer-2020.json |
@@ -266,11 +266,11 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Asset Management | 57 | https://devasheeshg.github.io/yc-api/industries/asset-management.json |
 | Automotive | 22 | https://devasheeshg.github.io/yc-api/industries/automotive.json |
 | Aviation and Space | 70 | https://devasheeshg.github.io/yc-api/industries/aviation-and-space.json |
-| B2B | 3255 | https://devasheeshg.github.io/yc-api/industries/b2b.json |
+| B2B | 3257 | https://devasheeshg.github.io/yc-api/industries/b2b.json |
 | Banking and Exchange | 74 | https://devasheeshg.github.io/yc-api/industries/banking-and-exchange.json |
 | Climate | 53 | https://devasheeshg.github.io/yc-api/industries/climate.json |
 | Construction | 52 | https://devasheeshg.github.io/yc-api/industries/construction.json |
-| Consumer | 893 | https://devasheeshg.github.io/yc-api/industries/consumer.json |
+| Consumer | 892 | https://devasheeshg.github.io/yc-api/industries/consumer.json |
 | Consumer Electronics | 52 | https://devasheeshg.github.io/yc-api/industries/consumer-electronics.json |
 | Consumer Finance | 91 | https://devasheeshg.github.io/yc-api/industries/consumer-finance.json |
 | Consumer Health and Wellness | 121 | https://devasheeshg.github.io/yc-api/industries/consumer-health-and-wellness.json |
@@ -283,12 +283,12 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Education | 126 | https://devasheeshg.github.io/yc-api/industries/education.json |
 | Energy | 62 | https://devasheeshg.github.io/yc-api/industries/energy.json |
 | Engineering, Product and Design | 637 | https://devasheeshg.github.io/yc-api/industries/engineering-product-and-design.json |
-| Finance and Accounting | 141 | https://devasheeshg.github.io/yc-api/industries/finance-and-accounting.json |
-| Fintech | 674 | https://devasheeshg.github.io/yc-api/industries/fintech.json |
+| Finance and Accounting | 142 | https://devasheeshg.github.io/yc-api/industries/finance-and-accounting.json |
+| Fintech | 673 | https://devasheeshg.github.io/yc-api/industries/fintech.json |
 | Food and Beverage | 93 | https://devasheeshg.github.io/yc-api/industries/food-and-beverage.json |
 | Gaming | 71 | https://devasheeshg.github.io/yc-api/industries/gaming.json |
 | Government | 47 | https://devasheeshg.github.io/yc-api/industries/government.json |
-| Healthcare | 716 | https://devasheeshg.github.io/yc-api/industries/healthcare.json |
+| Healthcare | 717 | https://devasheeshg.github.io/yc-api/industries/healthcare.json |
 | Healthcare IT | 144 | https://devasheeshg.github.io/yc-api/industries/healthcare-it.json |
 | Healthcare Services | 74 | https://devasheeshg.github.io/yc-api/industries/healthcare-services.json |
 | Home and Personal | 124 | https://devasheeshg.github.io/yc-api/industries/home-and-personal.json |
@@ -296,7 +296,7 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Human Resources | 84 | https://devasheeshg.github.io/yc-api/industries/human-resources.json |
 | Industrial Bio | 34 | https://devasheeshg.github.io/yc-api/industries/industrial-bio.json |
 | Industrials | 519 | https://devasheeshg.github.io/yc-api/industries/industrials.json |
-| Infrastructure | 347 | https://devasheeshg.github.io/yc-api/industries/infrastructure.json |
+| Infrastructure | 348 | https://devasheeshg.github.io/yc-api/industries/infrastructure.json |
 | Insurance | 72 | https://devasheeshg.github.io/yc-api/industries/insurance.json |
 | Job and Career Services | 20 | https://devasheeshg.github.io/yc-api/industries/job-and-career-services.json |
 | Legal | 61 | https://devasheeshg.github.io/yc-api/industries/legal.json |
@@ -304,9 +304,9 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Marketing | 175 | https://devasheeshg.github.io/yc-api/industries/marketing.json |
 | Medical Devices | 45 | https://devasheeshg.github.io/yc-api/industries/medical-devices.json |
 | Office Management | 25 | https://devasheeshg.github.io/yc-api/industries/office-management.json |
-| Operations | 154 | https://devasheeshg.github.io/yc-api/industries/operations.json |
-| Payments | 121 | https://devasheeshg.github.io/yc-api/industries/payments.json |
-| Productivity | 229 | https://devasheeshg.github.io/yc-api/industries/productivity.json |
+| Operations | 153 | https://devasheeshg.github.io/yc-api/industries/operations.json |
+| Payments | 120 | https://devasheeshg.github.io/yc-api/industries/payments.json |
+| Productivity | 230 | https://devasheeshg.github.io/yc-api/industries/productivity.json |
 | Real Estate and Construction | 166 | https://devasheeshg.github.io/yc-api/industries/real-estate-and-construction.json |
 | Recruiting and Talent | 76 | https://devasheeshg.github.io/yc-api/industries/recruiting-and-talent.json |
 | Retail | 126 | https://devasheeshg.github.io/yc-api/industries/retail.json |
@@ -316,7 +316,7 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Supply Chain and Logistics | 143 | https://devasheeshg.github.io/yc-api/industries/supply-chain-and-logistics.json |
 | Therapeutics | 65 | https://devasheeshg.github.io/yc-api/industries/therapeutics.json |
 | Transportation Services | 27 | https://devasheeshg.github.io/yc-api/industries/transportation-services.json |
-| Travel, Leisure and Tourism | 35 | https://devasheeshg.github.io/yc-api/industries/travel-leisure-and-tourism.json |
+| Travel, Leisure and Tourism | 34 | https://devasheeshg.github.io/yc-api/industries/travel-leisure-and-tourism.json |
 | Unspecified | 18 | https://devasheeshg.github.io/yc-api/industries/unspecified.json |
 | Virtual and Augmented Reality | 20 | https://devasheeshg.github.io/yc-api/industries/virtual-and-augmented-reality.json |
 </details>
@@ -334,7 +334,7 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | AI Assistant | 172 | https://devasheeshg.github.io/yc-api/tags/ai-assistant.json |
 | AI-Enhanced Learning | 47 | https://devasheeshg.github.io/yc-api/tags/ai-enhanced-learning.json |
 | AI-powered Drug Discovery | 41 | https://devasheeshg.github.io/yc-api/tags/ai-powered-drug-discovery.json |
-| AIOps | 70 | https://devasheeshg.github.io/yc-api/tags/aiops.json |
+| AIOps | 68 | https://devasheeshg.github.io/yc-api/tags/aiops.json |
 | API | 151 | https://devasheeshg.github.io/yc-api/tags/api.json |
 | APIs | 13 | https://devasheeshg.github.io/yc-api/tags/apis.json |
 | AR | 7 | https://devasheeshg.github.io/yc-api/tags/ar.json |
@@ -355,7 +355,7 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Assistive Tech | 6 | https://devasheeshg.github.io/yc-api/tags/assistive-tech.json |
 | Augmented Reality | 21 | https://devasheeshg.github.io/yc-api/tags/augmented-reality.json |
 | Auto Commerce | 6 | https://devasheeshg.github.io/yc-api/tags/auto-commerce.json |
-| Automation | 103 | https://devasheeshg.github.io/yc-api/tags/automation.json |
+| Automation | 102 | https://devasheeshg.github.io/yc-api/tags/automation.json |
 | Automotive | 24 | https://devasheeshg.github.io/yc-api/tags/automotive.json |
 | Autonomous Delivery | 10 | https://devasheeshg.github.io/yc-api/tags/autonomous-delivery.json |
 | Autonomous Shipping | 2 | https://devasheeshg.github.io/yc-api/tags/autonomous-shipping.json |
@@ -368,7 +368,7 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Billing | 6 | https://devasheeshg.github.io/yc-api/tags/billing.json |
 | Biometrics | 6 | https://devasheeshg.github.io/yc-api/tags/biometrics.json |
 | Bioplastic | 3 | https://devasheeshg.github.io/yc-api/tags/bioplastic.json |
-| Biotech | 153 | https://devasheeshg.github.io/yc-api/tags/biotech.json |
+| Biotech | 154 | https://devasheeshg.github.io/yc-api/tags/biotech.json |
 | Biotechnology | 23 | https://devasheeshg.github.io/yc-api/tags/biotechnology.json |
 | Blockchain | 2 | https://devasheeshg.github.io/yc-api/tags/blockchain.json |
 | Booking | 2 | https://devasheeshg.github.io/yc-api/tags/booking.json |
@@ -397,15 +397,15 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Coding Bootcamps | 2 | https://devasheeshg.github.io/yc-api/tags/coding-bootcamps.json |
 | Collaboration | 49 | https://devasheeshg.github.io/yc-api/tags/collaboration.json |
 | Commercial Space Launch | 7 | https://devasheeshg.github.io/yc-api/tags/commercial-space-launch.json |
-| Community | 59 | https://devasheeshg.github.io/yc-api/tags/community.json |
+| Community | 58 | https://devasheeshg.github.io/yc-api/tags/community.json |
 | Compliance | 79 | https://devasheeshg.github.io/yc-api/tags/compliance.json |
 | Computational Storage | 1 | https://devasheeshg.github.io/yc-api/tags/computational-storage.json |
-| Computer Vision | 83 | https://devasheeshg.github.io/yc-api/tags/computer-vision.json |
+| Computer Vision | 84 | https://devasheeshg.github.io/yc-api/tags/computer-vision.json |
 | Construction | 78 | https://devasheeshg.github.io/yc-api/tags/construction.json |
 | Consumer | 260 | https://devasheeshg.github.io/yc-api/tags/consumer.json |
 | Consumer Finance | 36 | https://devasheeshg.github.io/yc-api/tags/consumer-finance.json |
 | Consumer Health Services | 106 | https://devasheeshg.github.io/yc-api/tags/consumer-health-services.json |
-| Consumer Products | 13 | https://devasheeshg.github.io/yc-api/tags/consumer-products.json |
+| Consumer Products | 14 | https://devasheeshg.github.io/yc-api/tags/consumer-products.json |
 | Conversational AI | 51 | https://devasheeshg.github.io/yc-api/tags/conversational-ai.json |
 | Conversational Banking | 2 | https://devasheeshg.github.io/yc-api/tags/conversational-banking.json |
 | Creator Economy | 38 | https://devasheeshg.github.io/yc-api/tags/creator-economy.json |
@@ -497,8 +497,8 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Hardware | 197 | https://devasheeshg.github.io/yc-api/tags/hardware.json |
 | Health & Wellness | 51 | https://devasheeshg.github.io/yc-api/tags/health-wellness.json |
 | Health Insurance | 30 | https://devasheeshg.github.io/yc-api/tags/health-insurance.json |
-| Health Tech | 182 | https://devasheeshg.github.io/yc-api/tags/health-tech.json |
-| Healthcare | 223 | https://devasheeshg.github.io/yc-api/tags/healthcare.json |
+| Health Tech | 183 | https://devasheeshg.github.io/yc-api/tags/health-tech.json |
+| Healthcare | 222 | https://devasheeshg.github.io/yc-api/tags/healthcare.json |
 | Healthcare IT | 44 | https://devasheeshg.github.io/yc-api/tags/healthcare-it.json |
 | Home Automation | 4 | https://devasheeshg.github.io/yc-api/tags/home-automation.json |
 | Home Services | 19 | https://devasheeshg.github.io/yc-api/tags/home-services.json |
@@ -512,7 +512,7 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Indoor Mapping | 2 | https://devasheeshg.github.io/yc-api/tags/indoor-mapping.json |
 | Industrial | 52 | https://devasheeshg.github.io/yc-api/tags/industrial.json |
 | Industrial Workplace Safety | 4 | https://devasheeshg.github.io/yc-api/tags/industrial-workplace-safety.json |
-| Infrastructure | 177 | https://devasheeshg.github.io/yc-api/tags/infrastructure.json |
+| Infrastructure | 179 | https://devasheeshg.github.io/yc-api/tags/infrastructure.json |
 | Insurance | 92 | https://devasheeshg.github.io/yc-api/tags/insurance.json |
 | International | 6 | https://devasheeshg.github.io/yc-api/tags/international.json |
 | Investing | 65 | https://devasheeshg.github.io/yc-api/tags/investing.json |
@@ -532,14 +532,14 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Location-based | 3 | https://devasheeshg.github.io/yc-api/tags/location-based.json |
 | Logistics | 138 | https://devasheeshg.github.io/yc-api/tags/logistics.json |
 | ML | 17 | https://devasheeshg.github.io/yc-api/tags/ml.json |
-| Machine Learning | 257 | https://devasheeshg.github.io/yc-api/tags/machine-learning.json |
+| Machine Learning | 258 | https://devasheeshg.github.io/yc-api/tags/machine-learning.json |
 | Manufacturing | 124 | https://devasheeshg.github.io/yc-api/tags/manufacturing.json |
 | Maritime | 5 | https://devasheeshg.github.io/yc-api/tags/maritime.json |
 | Market Research | 20 | https://devasheeshg.github.io/yc-api/tags/market-research.json |
 | Marketing | 127 | https://devasheeshg.github.io/yc-api/tags/marketing.json |
-| Marketplace | 311 | https://devasheeshg.github.io/yc-api/tags/marketplace.json |
+| Marketplace | 310 | https://devasheeshg.github.io/yc-api/tags/marketplace.json |
 | Media | 44 | https://devasheeshg.github.io/yc-api/tags/media.json |
-| Medical Devices | 66 | https://devasheeshg.github.io/yc-api/tags/medical-devices.json |
+| Medical Devices | 67 | https://devasheeshg.github.io/yc-api/tags/medical-devices.json |
 | Medical Robotics | 5 | https://devasheeshg.github.io/yc-api/tags/medical-robotics.json |
 | Mental Health | 9 | https://devasheeshg.github.io/yc-api/tags/mental-health.json |
 | Mental Health Tech | 36 | https://devasheeshg.github.io/yc-api/tags/mental-health-tech.json |
@@ -549,7 +549,7 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Microinsurance | 3 | https://devasheeshg.github.io/yc-api/tags/microinsurance.json |
 | Mining | 6 | https://devasheeshg.github.io/yc-api/tags/mining.json |
 | Mobility | 13 | https://devasheeshg.github.io/yc-api/tags/mobility.json |
-| Monitoring | 17 | https://devasheeshg.github.io/yc-api/tags/monitoring.json |
+| Monitoring | 16 | https://devasheeshg.github.io/yc-api/tags/monitoring.json |
 | Music | 22 | https://devasheeshg.github.io/yc-api/tags/music.json |
 | NFT | 4 | https://devasheeshg.github.io/yc-api/tags/nft.json |
 | NLP | 20 | https://devasheeshg.github.io/yc-api/tags/nlp.json |
@@ -567,7 +567,7 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Note-taking | 5 | https://devasheeshg.github.io/yc-api/tags/note-taking.json |
 | Notifications | 2 | https://devasheeshg.github.io/yc-api/tags/notifications.json |
 | Oncology | 21 | https://devasheeshg.github.io/yc-api/tags/oncology.json |
-| Open Source | 183 | https://devasheeshg.github.io/yc-api/tags/open-source.json |
+| Open Source | 184 | https://devasheeshg.github.io/yc-api/tags/open-source.json |
 | Operations | 46 | https://devasheeshg.github.io/yc-api/tags/operations.json |
 | Payments | 147 | https://devasheeshg.github.io/yc-api/tags/payments.json |
 | Payroll | 14 | https://devasheeshg.github.io/yc-api/tags/payroll.json |
@@ -605,7 +605,7 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | SEO | 7 | https://devasheeshg.github.io/yc-api/tags/seo.json |
 | SMB | 21 | https://devasheeshg.github.io/yc-api/tags/smb.json |
 | SMS | 7 | https://devasheeshg.github.io/yc-api/tags/sms.json |
-| SaaS | 1106 | https://devasheeshg.github.io/yc-api/tags/saas.json |
+| SaaS | 1104 | https://devasheeshg.github.io/yc-api/tags/saas.json |
 | Sales | 125 | https://devasheeshg.github.io/yc-api/tags/sales.json |
 | Sales Enablement | 43 | https://devasheeshg.github.io/yc-api/tags/sales-enablement.json |
 | Satellites | 24 | https://devasheeshg.github.io/yc-api/tags/satellites.json |
@@ -650,7 +650,7 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Time Series | 3 | https://devasheeshg.github.io/yc-api/tags/time-series.json |
 | Trading | 21 | https://devasheeshg.github.io/yc-api/tags/trading.json |
 | Transportation | 39 | https://devasheeshg.github.io/yc-api/tags/transportation.json |
-| Travel | 51 | https://devasheeshg.github.io/yc-api/tags/travel.json |
+| Travel | 50 | https://devasheeshg.github.io/yc-api/tags/travel.json |
 | Trust & Safety | 3 | https://devasheeshg.github.io/yc-api/tags/trust-safety.json |
 | Unmanned Vehicle | 5 | https://devasheeshg.github.io/yc-api/tags/unmanned-vehicle.json |
 | VR Health | 2 | https://devasheeshg.github.io/yc-api/tags/vr-health.json |
