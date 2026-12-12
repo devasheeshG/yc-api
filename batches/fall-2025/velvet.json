@@ -1,0 +1,98 @@
+{
+  "id": 30995,
+  "name": "Velvet",
+  "slug": "velvet",
+  "former_names": [
+    "Inline",
+    "Lenscape"
+  ],
+  "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/3c02ad81894db8e1b1d0e71c379c7cae04211613.png",
+  "website": "https://velvetlab.ai",
+  "all_locations": "San Francisco, CA, USA",
+  "long_description": "Expressive conversational AI",
+  "one_liner": "Expressive conversational AI",
+  "team_size": 4,
+  "industry": "B2B",
+  "subindustry": "B2B",
+  "launched_at": 1761236237,
+  "tags": [
+    "Generative AI",
+    "Data Engineering",
+    "AI",
+    "Conversational AI"
+  ],
+  "tags_highlighted": [],
+  "top_company": false,
+  "isHiring": false,
+  "nonprofit": false,
+  "batch": "Fall 2025",
+  "status": "Active",
+  "industries": [
+    "B2B"
+  ],
+  "regions": [
+    "United States of America",
+    "America / Canada"
+  ],
+  "stage": "Early",
+  "partners": "David",
+  "app_video_public": false,
+  "demo_day_video_public": false,
+  "app_answers": null,
+  "question_answers": null,
+  "url": "https://www.ycombinator.com/companies/velvet",
+  "api": "https://devasheeshg.github.io/yc-api/batches/fall-2025/velvet.json",
+  "year_founded": 2025,
+  "city": "San Francisco",
+  "country": "US",
+  "linkedin_url": "https://www.linkedin.com/company/velvet-ai-lab/",
+  "x_url": "https://x.com/Velvet_Lab_",
+  "fb_url": null,
+  "cb_url": null,
+  "github_url": null,
+  "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/3c02ad81894db8e1b1d0e71c379c7cae04211613.png",
+  "app_video_url": null,
+  "dday_video_url": null,
+  "company_photos": [
+    "https://bookface-images.s3.us-west-2.amazonaws.com/attachments/3e66656b5e1c4869bcbecd4c0bef2936af174b35.png"
+  ],
+  "primary_partner": {
+    "name": "David Lieb",
+    "url": "https://www.ycombinator.com/people/david-lieb"
+  },
+  "founders": [
+    {
+      "user_id": 2559459,
+      "full_name": "Lucas Mantovani",
+      "title": "Founder/CEO",
+      "founder_bio": "Co-founder, CEO of Velvet. Ex conversational models + youngest member @ Meta FAIR. CS honors @ UChicago. Brazilian olympiad medalist in Math + Physics.\n",
+      "is_active": true,
+      "linkedin_url": "https://www.linkedin.com/in/lucas-mantovani-a446a61a9",
+      "x_url": "https://x.com/lrmantovani_",
+      "avatar_thumb_url": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/18122521571dcca4dbbd773deaf133f79578c670.jpg"
+    },
+    {
+      "user_id": 2292731,
+      "full_name": "Lucas Tucker",
+      "title": "Founder/CTO",
+      "founder_bio": "Co-founder, CTO of Velvet. Previously at Adobe. Math and Computer Science at UChicago.",
+      "is_active": true,
+      "linkedin_url": "https://www.linkedin.com/in/lucas-tucker-21b278175",
+      "x_url": "",
+      "avatar_thumb_url": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dba8487d05c5b0e40e12c4d46ec70f578f4555b7.jpg"
+    }
+  ],
+  "jobs": [],
+  "news": [],
+  "launches": [
+    {
+      "id": 134719,
+      "title": "Velvet: Building a model that my grandparents can talk to",
+      "tagline": "Most conversational models struggle to understand and recreate accents. Ivy was trained to fix this.",
+      "body": "**What we built**\n\nAccent comprehension is one of the biggest problems for frontier speech models. On [Tau Voice](https://sierra.ai/blog/tau-voice-benchmarking-real-time-voice-agents-on-real-world-tasks), one of the most well-regarded benchmarks for voice agents, accents degrade models’ task completion rates by more than any other factor, including background noise. For example, Grok Voice’s task success rates go down by 18% and GPT-Live’s by 10% when the caller uses accented speech. \n\nTo address this problem, we trained Ivy, a full duplex speech model that excels at both understanding and recreating accented speech. We believe that it is a major step forward for enterprises who are trying to make their customer support experience more accessible to users all across the world, whether they are in the American South, Australia, or India. It is the model that my Brazilian grandparents (who have a thick accent) wish they could speak to when picking up the phone.\n\n**Who this is For**\n\nIvy is built for companies deploying voice agents that interact directly with customers across different regions and accent variations. This is particularly important for enterprises operating across diverse English-speaking markets, where customers expect agents to understand regional pronunciation, vocabulary, and conversational norms.\n\n**Training**\n\nIvy is trained on Mosaic, our purpose-built audiovisual dataset spanning 5,000 hours of in-person conversational interaction. Mosaic features English accents across 100+ countries of origin, with approximately 44% male and 56% female participants. To get gains in accent production, we use reinforcement learning (RL) with a trained classifier judge as part of the reward. We also rely on supervised fine-tuning to teach the model how to emulate regional vocabulary. \n\nTo get gains in accent comprehension, we teach Ivy to generate transcriptions of its interlocutor’s speech while producing its own text tokens. To make the model robust to real-world, noisy settings, we add phone-line and background-noise effects to part of the training data’s audio corpus. \n\n**Evaluation**\n\nTo evaluate accent understanding, we compare Ivy’s transcriptions against two streaming STT models, ElevenLabs Scribe v3 Realtime and Cartesia ink-2, on 6,120 caller turns (28.5 hours of caller speech) from 1,140 simulated [Tau Voice](https://sierra.ai/blog/tau-voice-benchmarking-real-time-voice-agents-on-real-world-tasks) calls (71 hours) with English speakers of the following accents: American, Bengali, Marathi-Indian, Senegalese-French and Sichuan. Every system hears the audio in real time, and we score the words it has on screen 2 seconds after each word is spoken.\n\n![uploaded image](/media/?type=post&id=134719&key=user_uploads/2559459/4aa4003c-35d2-4d91-8c84-5e7c511a541a)\n\nIvy matches ElevenLabs on clean audio, trails it by 0.4 points through a phone line, and beats Cartesia in both. By teaching the model to natively produce STT, we get accent understanding on par with standalone STT models, while being a duplex model that can both understand and speak back to customers.\n\n**Ask**\n\nIf you are a company who wants to make your customer support experience more accessible to users across a variety of accents, please reach out! We are offering self-hosted enterprise deployments, and are happy to work with your team and ensure that the model is integrated seamlessly into your existing voice agent setup.\n\nTo learn more, check out our website - <https://velvetlab.ai/blog/casual-conversational-models>",
+      "url": "https://www.ycombinator.com/launches/Z2t-velvet-building-a-model-that-my-grandparents-can-talk-to",
+      "votes": 7,
+      "created_at": "2026-12-07T16:00:00.097Z"
+    }
+  ]
+}

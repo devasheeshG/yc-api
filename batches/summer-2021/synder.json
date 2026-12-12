@@ -1,0 +1,87 @@
+{
+  "id": 24859,
+  "name": "Synder",
+  "slug": "synder",
+  "former_names": [],
+  "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/cbfbdd6f698428d00defbe49ae298e9ee23d8d76.png",
+  "website": "https://synder.com",
+  "all_locations": "San Francisco, CA, USA",
+  "long_description": "Synder reconciles every channel and processor into one ledger that ties to the bank – every fee, refund, payout, and chargeback matched to the order behind it.\r\n\r\nEverything downstream inherits that. Your close, your margin questions, and any AI you point at your finances all read the same numbers – and every one of them traces back to the transaction that produced it.",
+  "one_liner": "Financial data your AI can actually trust",
+  "team_size": null,
+  "industry": "B2B",
+  "subindustry": "B2B -> Finance and Accounting",
+  "launched_at": 1625691576,
+  "tags": [
+    "SaaS",
+    "E-commerce"
+  ],
+  "tags_highlighted": [],
+  "top_company": false,
+  "isHiring": false,
+  "nonprofit": false,
+  "batch": "Summer 2021",
+  "status": "Active",
+  "industries": [
+    "B2B",
+    "Finance and Accounting"
+  ],
+  "regions": [
+    "United States of America",
+    "America / Canada",
+    "Remote",
+    "Partly Remote"
+  ],
+  "stage": "Early",
+  "partners": "Unspecified",
+  "app_video_public": false,
+  "demo_day_video_public": false,
+  "app_answers": null,
+  "question_answers": null,
+  "url": "https://www.ycombinator.com/companies/synder",
+  "api": "https://devasheeshg.github.io/yc-api/batches/summer-2021/synder.json",
+  "year_founded": 2020,
+  "city": "San Francisco",
+  "country": "US",
+  "linkedin_url": "https://www.linkedin.com/company/synderapp",
+  "x_url": "https://twitter.com/SynderApp",
+  "fb_url": "https://www.facebook.com/SynderHQ",
+  "cb_url": "https://www.crunchbase.com/organization/cloudbusiness",
+  "github_url": null,
+  "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/cbfbdd6f698428d00defbe49ae298e9ee23d8d76.png",
+  "app_video_url": null,
+  "dday_video_url": null,
+  "company_photos": [],
+  "primary_partner": null,
+  "founders": [
+    {
+      "user_id": 304387,
+      "full_name": "Michael Astreiko",
+      "title": "Founder",
+      "founder_bio": "Starting in the eCommerce domain, during the last 7 years moved to the FinTech sphere and with the main focus on online sales, accounting & bookkeeping, and business automation delivering various solutions that are successfully serving thousands of businesses around the globe.\n\nLoving husband and father of 3 children with a lot of attention paid to fathers’ duties and family activities. Love sports and tennis&squash in particular.\n",
+      "is_active": true,
+      "linkedin_url": "https://www.linkedin.com/in/michaelastreiko/",
+      "x_url": "https://twitter.com/MichaelAstreiko",
+      "avatar_thumb_url": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c898928fa80b27393c0b563c93850d21901c2ded.jpg"
+    }
+  ],
+  "jobs": [],
+  "news": [
+    {
+      "title": "Accounting platform Synder raises $2M to automate e-commerce bookkeeping – TechCrunch",
+      "url": "https://techcrunch.com/2021/08/27/accounting-platform-synder-raises-2m-to-automate-e-commerce-bookkeeping/",
+      "date": "Aug 27, 2021"
+    }
+  ],
+  "launches": [
+    {
+      "id": 132934,
+      "title": "Cruise: the open-source software factory Synder's engineers ship with every day",
+      "tagline": "Ticket in, reviewed pull request out. Coding agents for a whole team, not one terminal.",
+      "body": "**TL;DR:** Cruise takes a task from the ticket to a reviewed pull request, on Claude Code with [gstack](https://github.com/garrytan/gstack) and [superpowers](https://github.com/obra/superpowers) skills. Open source (MIT), self-hosted. We built it for ourselves in March and have run our real work through it since the end of August. For each task you choose: approve every phase yourself, or let Autopilot run them. Every pull request needs approval from at least one person. Audit logs are in place.\n\n<https://youtu.be/z-AXgFuzacY> \n\n**Star the repo:** <https://github.com/SynderAccounting/cruise>\n\n**Try the live demo:** <https://app.trycruise.ai>\n\n**The problem**\n\nCoding agents made the typing fast, but the loop around it is still manual. Someone reads the ticket, works out the current code, writes a plan, watches the agent, opens the PR, chases reviewers, answers comments, fixes the build and resolves conflicts.\n\nRunning more agents in parallel doesn't fix this. A team needs a process: a shared queue, someone accountable for each task, approvals, and reviews that don't stall. Many teams are wiring up their own software factory to get there. We did too.\n\n**How we got here**\n\nWe began building it in March and only put real tickets through it at the end of August. We started small, with the simplest tickets, and have been giving it more complex ones as it earned trust.\n\n**Results so far (August to November)**\n\nWe process 34% more tickets per week. Average days to deliver, with Cruise against without:\n\n![uploaded image](/media/?type=post&id=132934&key=user_uploads/304387/fc3de1ac-0280-4c7b-8997-3a77cb7fb6c8)\n\nSupport tickets are the exception. They arrive with less detail than the agent needs, so they take longer with Cruise than without.\n\n**What Cruise does**\n\n![uploaded image](/media/?type=post&id=132934&key=user_uploads/304387/5c76968a-162d-4ee5-9273-4bfaaf5323e4)\n\n* **Five phases, each a separate agent session:** Research → Design → Plan → Implement → Review. The first three produce documents you can read, and Implement writes code and tests and opens PRs across one or several repos.\n* **gstack and superpowers built in:** turn on Expert Mode for a phase and the agent runs it with the matching  skills.\n* **Autopilot:** by default a person approves each phase or sends it back with feedback. With Autopilot on, each phase starts the next without waiting. It never closes a task, so a human still merges.\n* **The review loop is handled:** it requests reviewers, answers comments, pushes fixes, repairs a red build and merges the base branch on conflicts.\n* **Built for a team:** tasks come from Jira, GitHub issues or Slack (/cruise command). Commits and PRs go out under the GitHub account of the person driving the task.\n* **Your infrastructure:** your server, your keys, your repos. Use Claude Code, Codex or Gemini CLI, chosen per phase.\n\n**Who it's for**\n\nEngineering teams of 10 to 100 on GitHub, with CI and written tickets. We run it with 22 engineers.\n\n**Try it in 10 minutes, no install**\n\nVoyage is a small sample app for planning a trip with friends: <https://synderaccounting.github.io/cruise-voyage/>\n\n1. Sign in at <https://app.trycruise.ai> as the demo product owner (logins are in the README).\n2. Create a task for Voyage, or pick one of the starter issues. The app ships with a few known bugs on purpose.\n3. Approve Research, Design, Plan and Implement. The agents run for real.\n4. Cruise opens a pull request on the Voyage repo with a live preview, so you can click through your change in the running app.\n\nThe demo is shared, so you will also see what other people started.\n\n**Run your own copy**\n\ngit clone <https://github.com/SynderAccounting/cruise.git> &amp;&amp; cd cruise &amp;&amp; docker compose -f docker/quickstart/docker-compose.yml up -d --build\n\nYou need Docker with Compose v2 and about 4 GB of free memory. It takes about 20 minutes to the first PR.\n\n**Docs**\n\n[Install](https://github.com/SynderAccounting/cruise/blob/main/guides/install.md) · [Getting started](https://github.com/SynderAccounting/cruise/blob/main/guides/getting-started.md) · [User guide](https://github.com/SynderAccounting/cruise/blob/main/cruise-ui/src/features/delivery/delivery-guide.md) · [Command line](https://github.com/SynderAccounting/cruise/blob/main/cruise-cli/README.md)\n\n**Asks**\n\n1. Run it on one real ticket and tell us where it breaks.\n2. Questions or problems: open an issue on GitHub or email [hello@trycruise.ai](mailto:hello@trycruise.ai).\n3. Star the repo if it's useful.\n\nOne honest note: Cruise is an important internal product for us, and we will keep contributing to it. But it is not our primary business, so fixes and replies to issues can take time. Please bear with us.",
+      "url": "https://www.ycombinator.com/launches/Ya6-cruise-the-open-source-software-factory-synder-s-engineers-ship-with-every-day",
+      "votes": 9,
+      "created_at": "2026-12-02T23:48:48.718Z"
+    }
+  ]
+}

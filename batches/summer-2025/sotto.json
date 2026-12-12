@@ -1,0 +1,84 @@
+{
+  "id": 30803,
+  "name": "sotto",
+  "slug": "sotto",
+  "former_names": [
+    "Mobile Operator",
+    "Sotto"
+  ],
+  "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/bf528c0d9a195215a8a1af2433c51f6e80c5b81f.png",
+  "website": "https://sottoring.com",
+  "all_locations": "Shenzhen, Guangdong, China",
+  "long_description": "sotto is a ring you whisper to.\r\n\r\nTalk to Claude and ChatGPT without anyone hearing you.\r\n\r\nIn an open space, a coffee shop, wherever you are.",
+  "one_liner": "A ring you whisper to. It types wherever your cursor is.",
+  "team_size": 1,
+  "industry": "Consumer",
+  "subindustry": "Consumer",
+  "launched_at": 1754272215,
+  "tags": [
+    "Consumer",
+    "Consumer Products"
+  ],
+  "tags_highlighted": [],
+  "top_company": false,
+  "isHiring": false,
+  "nonprofit": false,
+  "batch": "Summer 2025",
+  "status": "Active",
+  "industries": [
+    "Consumer"
+  ],
+  "regions": [
+    "China",
+    "East Asia"
+  ],
+  "stage": "Early",
+  "partners": "Jon",
+  "app_video_public": false,
+  "demo_day_video_public": false,
+  "app_answers": null,
+  "question_answers": null,
+  "url": "https://www.ycombinator.com/companies/sotto",
+  "api": "https://devasheeshg.github.io/yc-api/batches/summer-2025/sotto.json",
+  "year_founded": 2025,
+  "city": "Shenzhen",
+  "country": "CN",
+  "linkedin_url": "https://www.linkedin.com/company/108250401",
+  "x_url": "",
+  "fb_url": null,
+  "cb_url": null,
+  "github_url": null,
+  "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/bf528c0d9a195215a8a1af2433c51f6e80c5b81f.png",
+  "app_video_url": null,
+  "dday_video_url": null,
+  "company_photos": [],
+  "primary_partner": {
+    "name": "Jon Xu",
+    "url": "https://www.ycombinator.com/people/jon-xu"
+  },
+  "founders": [
+    {
+      "user_id": 2183084,
+      "full_name": "Filippo Facioni",
+      "title": "Founder/CEO",
+      "founder_bio": "put your ring where your mouth is\n\n\nsottoring.com",
+      "is_active": true,
+      "linkedin_url": "https://www.linkedin.com/in/filippo-facioni-678b08181/",
+      "x_url": "https://x.com/tryhardfifi",
+      "avatar_thumb_url": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/634191fdbb05d1fce78006bff1358c039d802392.jpg"
+    }
+  ],
+  "jobs": [],
+  "news": [],
+  "launches": [
+    {
+      "id": 92733,
+      "title": "Mobile Operator: an AI agent that does QA on Mobile Apps",
+      "tagline": "Finds bugs before your users do.",
+      "body": "I’m Filippo and I’m building **Mobile Operator**, an AI agent that does QA on your mobile app like a real user.\n\nIt taps and swipes through your app just like a human. No code access, no setup, just upload a build.\n\nIt helps teams catch everything from critical bugs (like crashes) to subtle UX issues that don’t show up in logs but that users definitely notice.\n\nFrom one of our clients:\n\n> _We used to have a weekly release ritual where the whole team would spend a few hours manually testing the app. Now, Mobile Operator handles it all, without any overhead. Most impressive part? It always finds bugs._\n\n**Demo video:**\\\nhttps://youtu.be/RCsdC-NQnWI\n\n---\n\n**The problem:**\n\nEngineers and PMs waste hours running the same test flows every week, and bugs still slip through. Automated QA? Flaky, fragile, and painful to maintain.\n\nFor mobile apps, a critical bug in production isn’t a quick fix. You have to resubmit to the App Store and wait, best case, you're down for a few hours. Worst case? Several days.\n\n---\n\n**Our solution:**\n\nMobile Operator runs end-to-end tests in two modes:\n\n* **Explore Mode** – the AI freely explores your app to find bugs or generate test suites\n* **Prompt Mode** – describe a test in natural language and it runs it for you\n\nNo config. No scripting. Just drop a build and go.\n\nYou can choose when to run Mobile Operator. Some teams run it on every PR others before every release. Within two hours of sending us a build, you’ll get an exhaustive report with all of the issues we found.\n\n---\n\n**Backstory:**\n\nI’ve spent 4+ years building mobile apps used by 50M+ users, as an engineer and PM. Manual QA was always the worst part, I hated spending time on it, and even worse, we _still_ shipped critical bugs that put the business at risk. That’s why I built Mobile Operator.\n\n---\n\n---\n\n🫶 **Asks:**\n\n– Got a mobile app? [Book a call](https://calendly.com/fifacioni/30min?month=2025-08)\\\n– Know mobile teams drowning in flaky automated tests or endless manual QA? Send them my way 🙏\n\n📧 [filippo@mobileoperator.com](mailto:filippo@mobileoperator.com)\n\n---\n\nThanks for reading 🚀\n\n![uploaded image](/media/?type=post&id=92733&key=user_uploads/2183084/231d3256-e27b-4524-a8f3-d438c4c10628)\n\n---",
+      "url": "https://www.ycombinator.com/launches/O7h-mobile-operator-an-ai-agent-that-does-qa-on-mobile-apps",
+      "votes": 34,
+      "created_at": "2025-08-05T03:24:17.079Z"
+    }
+  ]
+}
