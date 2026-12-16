@@ -176,7 +176,7 @@ Both SDKs are fully typed, support async, and wrap every endpoint. See [Python S
 
 API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 
-- Last updated: December 15, 2026 at 05:26 PM UTC
+- Last updated: December 16, 2026 at 10:30 AM UTC
 - Companies: 6416
 - Batches: 51
 - Industries: 59
@@ -330,12 +330,12 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | --- | ---- | ------------ |
 | 3D Printed Foods | 1 | https://devasheeshg.github.io/yc-api/tags/3d-printed-foods.json |
 | 3D Printing | 13 | https://devasheeshg.github.io/yc-api/tags/3d-printing.json |
-| AI | 1924 | https://devasheeshg.github.io/yc-api/tags/ai.json |
+| AI | 1926 | https://devasheeshg.github.io/yc-api/tags/ai.json |
 | AI Assistant | 172 | https://devasheeshg.github.io/yc-api/tags/ai-assistant.json |
 | AI-Enhanced Learning | 47 | https://devasheeshg.github.io/yc-api/tags/ai-enhanced-learning.json |
 | AI-powered Drug Discovery | 42 | https://devasheeshg.github.io/yc-api/tags/ai-powered-drug-discovery.json |
 | AIOps | 68 | https://devasheeshg.github.io/yc-api/tags/aiops.json |
-| API | 151 | https://devasheeshg.github.io/yc-api/tags/api.json |
+| API | 152 | https://devasheeshg.github.io/yc-api/tags/api.json |
 | APIs | 13 | https://devasheeshg.github.io/yc-api/tags/apis.json |
 | AR | 7 | https://devasheeshg.github.io/yc-api/tags/ar.json |
 | Advanced Materials | 11 | https://devasheeshg.github.io/yc-api/tags/advanced-materials.json |
@@ -439,8 +439,8 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Design | 34 | https://devasheeshg.github.io/yc-api/tags/design.json |
 | Design Tools | 62 | https://devasheeshg.github.io/yc-api/tags/design-tools.json |
 | DevOps | 50 | https://devasheeshg.github.io/yc-api/tags/devops.json |
-| DevSecOps | 38 | https://devasheeshg.github.io/yc-api/tags/devsecops.json |
-| Developer Tools | 586 | https://devasheeshg.github.io/yc-api/tags/developer-tools.json |
+| DevSecOps | 39 | https://devasheeshg.github.io/yc-api/tags/devsecops.json |
+| Developer Tools | 587 | https://devasheeshg.github.io/yc-api/tags/developer-tools.json |
 | Diagnostics | 34 | https://devasheeshg.github.io/yc-api/tags/diagnostics.json |
 | Digital Freight Brokerage | 4 | https://devasheeshg.github.io/yc-api/tags/digital-freight-brokerage.json |
 | Digital Health | 118 | https://devasheeshg.github.io/yc-api/tags/digital-health.json |
@@ -449,7 +449,7 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Drones | 40 | https://devasheeshg.github.io/yc-api/tags/drones.json |
 | Drug Delivery | 7 | https://devasheeshg.github.io/yc-api/tags/drug-delivery.json |
 | Drug discovery | 36 | https://devasheeshg.github.io/yc-api/tags/drug-discovery.json |
-| E-commerce | 195 | https://devasheeshg.github.io/yc-api/tags/e-commerce.json |
+| E-commerce | 196 | https://devasheeshg.github.io/yc-api/tags/e-commerce.json |
 | Edge Computing Semiconductors | 6 | https://devasheeshg.github.io/yc-api/tags/edge-computing-semiconductors.json |
 | Edtech | 21 | https://devasheeshg.github.io/yc-api/tags/edtech.json |
 | Education | 165 | https://devasheeshg.github.io/yc-api/tags/education.json |
@@ -512,7 +512,7 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Indoor Mapping | 2 | https://devasheeshg.github.io/yc-api/tags/indoor-mapping.json |
 | Industrial | 52 | https://devasheeshg.github.io/yc-api/tags/industrial.json |
 | Industrial Workplace Safety | 4 | https://devasheeshg.github.io/yc-api/tags/industrial-workplace-safety.json |
-| Infrastructure | 183 | https://devasheeshg.github.io/yc-api/tags/infrastructure.json |
+| Infrastructure | 184 | https://devasheeshg.github.io/yc-api/tags/infrastructure.json |
 | Insurance | 92 | https://devasheeshg.github.io/yc-api/tags/insurance.json |
 | International | 6 | https://devasheeshg.github.io/yc-api/tags/international.json |
 | Investing | 66 | https://devasheeshg.github.io/yc-api/tags/investing.json |
@@ -543,7 +543,7 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Medical Robotics | 5 | https://devasheeshg.github.io/yc-api/tags/medical-robotics.json |
 | Mental Health | 9 | https://devasheeshg.github.io/yc-api/tags/mental-health.json |
 | Mental Health Tech | 36 | https://devasheeshg.github.io/yc-api/tags/mental-health-tech.json |
-| Messaging | 43 | https://devasheeshg.github.io/yc-api/tags/messaging.json |
+| Messaging | 44 | https://devasheeshg.github.io/yc-api/tags/messaging.json |
 | Metaverse | 8 | https://devasheeshg.github.io/yc-api/tags/metaverse.json |
 | Microfluidics | 5 | https://devasheeshg.github.io/yc-api/tags/microfluidics.json |
 | Microinsurance | 3 | https://devasheeshg.github.io/yc-api/tags/microinsurance.json |
@@ -611,7 +611,7 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Satellites | 24 | https://devasheeshg.github.io/yc-api/tags/satellites.json |
 | Scheduling | 12 | https://devasheeshg.github.io/yc-api/tags/scheduling.json |
 | Search | 19 | https://devasheeshg.github.io/yc-api/tags/search.json |
-| Security | 96 | https://devasheeshg.github.io/yc-api/tags/security.json |
+| Security | 97 | https://devasheeshg.github.io/yc-api/tags/security.json |
 | Security Orchestration, Automation and Response (SOAR) | 3 | https://devasheeshg.github.io/yc-api/tags/security-orchestration-automation-and-response-soar.json |
 | Self-Driving Vehicles | 7 | https://devasheeshg.github.io/yc-api/tags/self-driving-vehicles.json |
 | Semiconductors | 21 | https://devasheeshg.github.io/yc-api/tags/semiconductors.json |
