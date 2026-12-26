@@ -176,7 +176,7 @@ Both SDKs are fully typed, support async, and wrap every endpoint. See [Python S
 
 API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 
-- Last updated: December 25, 2026 at 03:45 AM UTC
+- Last updated: December 26, 2026 at 03:42 AM UTC
 - Companies: 6425
 - Batches: 52
 - Industries: 59
@@ -331,7 +331,7 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | --- | ---- | ------------ |
 | 3D Printed Foods | 1 | https://devasheeshg.github.io/yc-api/tags/3d-printed-foods.json |
 | 3D Printing | 13 | https://devasheeshg.github.io/yc-api/tags/3d-printing.json |
-| AI | 1932 | https://devasheeshg.github.io/yc-api/tags/ai.json |
+| AI | 1934 | https://devasheeshg.github.io/yc-api/tags/ai.json |
 | AI Assistant | 172 | https://devasheeshg.github.io/yc-api/tags/ai-assistant.json |
 | AI-Enhanced Learning | 47 | https://devasheeshg.github.io/yc-api/tags/ai-enhanced-learning.json |
 | AI-powered Drug Discovery | 43 | https://devasheeshg.github.io/yc-api/tags/ai-powered-drug-discovery.json |
@@ -403,7 +403,7 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Computational Storage | 1 | https://devasheeshg.github.io/yc-api/tags/computational-storage.json |
 | Computer Vision | 84 | https://devasheeshg.github.io/yc-api/tags/computer-vision.json |
 | Construction | 79 | https://devasheeshg.github.io/yc-api/tags/construction.json |
-| Consumer | 263 | https://devasheeshg.github.io/yc-api/tags/consumer.json |
+| Consumer | 264 | https://devasheeshg.github.io/yc-api/tags/consumer.json |
 | Consumer Finance | 36 | https://devasheeshg.github.io/yc-api/tags/consumer-finance.json |
 | Consumer Health Services | 107 | https://devasheeshg.github.io/yc-api/tags/consumer-health-services.json |
 | Consumer Products | 15 | https://devasheeshg.github.io/yc-api/tags/consumer-products.json |
@@ -450,7 +450,7 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Drones | 40 | https://devasheeshg.github.io/yc-api/tags/drones.json |
 | Drug Delivery | 7 | https://devasheeshg.github.io/yc-api/tags/drug-delivery.json |
 | Drug discovery | 37 | https://devasheeshg.github.io/yc-api/tags/drug-discovery.json |
-| E-commerce | 196 | https://devasheeshg.github.io/yc-api/tags/e-commerce.json |
+| E-commerce | 195 | https://devasheeshg.github.io/yc-api/tags/e-commerce.json |
 | Edge Computing Semiconductors | 6 | https://devasheeshg.github.io/yc-api/tags/edge-computing-semiconductors.json |
 | Edtech | 21 | https://devasheeshg.github.io/yc-api/tags/edtech.json |
 | Education | 165 | https://devasheeshg.github.io/yc-api/tags/education.json |
@@ -482,7 +482,7 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Fundraising | 3 | https://devasheeshg.github.io/yc-api/tags/fundraising.json |
 | Furniture | 6 | https://devasheeshg.github.io/yc-api/tags/furniture.json |
 | Fusion Energy | 3 | https://devasheeshg.github.io/yc-api/tags/fusion-energy.json |
-| Gaming | 90 | https://devasheeshg.github.io/yc-api/tags/gaming.json |
+| Gaming | 91 | https://devasheeshg.github.io/yc-api/tags/gaming.json |
 | Gardening | 1 | https://devasheeshg.github.io/yc-api/tags/gardening.json |
 | Gene Therapy | 15 | https://devasheeshg.github.io/yc-api/tags/gene-therapy.json |
 | Generative AI | 258 | https://devasheeshg.github.io/yc-api/tags/generative-ai.json |
@@ -498,7 +498,7 @@ API endpoint: https://devasheeshg.github.io/yc-api/meta.json
 | Hardware | 200 | https://devasheeshg.github.io/yc-api/tags/hardware.json |
 | Health & Wellness | 51 | https://devasheeshg.github.io/yc-api/tags/health-wellness.json |
 | Health Insurance | 30 | https://devasheeshg.github.io/yc-api/tags/health-insurance.json |
-| Health Tech | 183 | https://devasheeshg.github.io/yc-api/tags/health-tech.json |
+| Health Tech | 184 | https://devasheeshg.github.io/yc-api/tags/health-tech.json |
 | Healthcare | 224 | https://devasheeshg.github.io/yc-api/tags/healthcare.json |
 | Healthcare IT | 44 | https://devasheeshg.github.io/yc-api/tags/healthcare-it.json |
 | Home Automation | 4 | https://devasheeshg.github.io/yc-api/tags/home-automation.json |
