@@ -1,0 +1,102 @@
+{
+  "id": 31419,
+  "name": "StableBrowse",
+  "slug": "stablebrowse",
+  "former_names": [],
+  "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/ed9bc479aa95e772450f53b3ce34a581c2a1e4b7.png",
+  "website": "https://stablebrowse.ai/",
+  "all_locations": "San Francisco, CA, USA",
+  "long_description": "",
+  "one_liner": "Building the Data Infrastructure layer for Physical AI. ",
+  "team_size": 3,
+  "industry": "Industrials",
+  "subindustry": "Industrials -> Manufacturing and Robotics",
+  "launched_at": 1774843315,
+  "tags": [
+    "Robotics",
+    "AI"
+  ],
+  "tags_highlighted": [],
+  "top_company": false,
+  "isHiring": false,
+  "nonprofit": false,
+  "batch": "Spring 2026",
+  "status": "Active",
+  "industries": [
+    "Industrials",
+    "Manufacturing and Robotics"
+  ],
+  "regions": [
+    "United States of America",
+    "America / Canada"
+  ],
+  "stage": "Early",
+  "partners": "Tom",
+  "app_video_public": false,
+  "demo_day_video_public": false,
+  "app_answers": null,
+  "question_answers": null,
+  "url": "https://www.ycombinator.com/companies/stablebrowse",
+  "api": "https://devasheeshg.github.io/yc-api/batches/spring-2026/stablebrowse.json",
+  "year_founded": 2026,
+  "city": "San Francisco",
+  "country": "US",
+  "linkedin_url": "https://www.linkedin.com/company/stablebrowse/",
+  "x_url": "",
+  "fb_url": null,
+  "cb_url": null,
+  "github_url": null,
+  "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/ed9bc479aa95e772450f53b3ce34a581c2a1e4b7.png",
+  "app_video_url": null,
+  "dday_video_url": null,
+  "company_photos": [],
+  "primary_partner": {
+    "name": "Tom Blomfield",
+    "url": "https://www.ycombinator.com/people/tom-blomfield"
+  },
+  "founders": [
+    {
+      "user_id": 1022491,
+      "full_name": "Deepit Shah",
+      "title": "Founder/CEO",
+      "founder_bio": "Founder @ StableBrowse | Ex-Amazon | UIUC - CS",
+      "is_active": true,
+      "linkedin_url": "https://www.linkedin.com/in/deepit-shah/",
+      "x_url": "https://x.com/deepitshah5",
+      "avatar_thumb_url": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f33bf28206493d6e6f6096a4ba197395c3295386.jpg"
+    },
+    {
+      "user_id": 1788727,
+      "full_name": "Jay Mehta",
+      "title": "Founder/CTO",
+      "founder_bio": "StableBrowse | Ex-Amazon |  Purdue CS",
+      "is_active": true,
+      "linkedin_url": "https://www.linkedin.com/in/jaymehta003",
+      "x_url": null,
+      "avatar_thumb_url": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2b4f29d89bb0329510b299a3749a8a2b49b50e88.jpg"
+    },
+    {
+      "user_id": 1853933,
+      "full_name": "Somansh Shah",
+      "title": "Founder/COO",
+      "founder_bio": "buildling @StableBrowse | Ex-Amazon | Ex-Founding Eng",
+      "is_active": true,
+      "linkedin_url": "https://www.linkedin.com/in/somanshshah",
+      "x_url": "",
+      "avatar_thumb_url": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/840cfefca7cfc1389c83e7ce0658b8c0588e1087.jpg"
+    }
+  ],
+  "jobs": [],
+  "news": [],
+  "launches": [
+    {
+      "id": 101987,
+      "title": "StableBrowse - Data Infra for Physical AI",
+      "tagline": "Scaling real-world pre-training and deployment data for general-purpose robots",
+      "body": "**TL;DR:** StableBrowse (YC P26) builds data infrastructure for physical AI. We’ve scaled real-world pre-training capture (2,000+ hrs/day of egocentric video and UMI demonstrations) and are now focusing on synchronized deployment data from robots operating in the field.\n\n**Ask:** If you have robots operating in the field, we’d love to work with you on capturing and structuring the data coming out of those deployments. If you’re pre-training a robot policy or world model, tell us which skills or environments you need. Reach us at [team@stablebrowse.ai](mailto:team@stablebrowse.ai) or visit [stablebrowse.ai](http://stablebrowse.ai).\n\n**Problem:** Training general-purpose robots requires two distinct data engines: massive real-world diversity for pre-training, and continuous field feedback once policies leave the lab.\n\nMost teams hit a wall on both fronts. Lab teleoperation is too slow and expensive to scale pre-training, while deployed fleets encounter unfamiliar layouts, edge-case objects, and failures without a reliable, time-aligned record of what the robot saw, what it executed, and when a human intervened - making it nearly impossible to turn real deployments into a training flywheel.\n\n**What we’ve built:** We started by solving the pre-training scale bottleneck with two high-throughput collection formats:\n\n* **Egocentric video:** We record people doing real work with monocular and stereo cameras, capturing 2,000+ hours a day across diverse environments.\n* **UMI demonstrations:** We record manipulation tasks with handheld grippers, producing synchronized episodes with estimated gripper trajectories and opening widths.\n\nOur pipeline processes thousands of hours of footage daily using models fine-tuned in-house to track hand pose and caption physical actions. Teams can inspect every episode frame-by-frame alongside depth, object masks, and action labels.\n\n**What’s next:** Deployment data is our core focus going forward. We already collect data from deployed robots on a smaller scale, and we’re expanding our infrastructure to capture synchronized observations, actions, failures, and human recoveries directly from production fleets in a train-ready format.",
+      "url": "https://www.ycombinator.com/launches/QWx-stablebrowse-data-infra-for-physical-ai",
+      "votes": 37,
+      "created_at": "2026-05-26T19:48:52.452Z"
+    }
+  ]
+}

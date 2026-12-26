@@ -1,0 +1,89 @@
+{
+  "id": 26253,
+  "name": "AiSupervision",
+  "slug": "aisupervision",
+  "former_names": [
+    "AISuperVision"
+  ],
+  "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/9ef38ec95af8ac6ef83269792c5ba62d68d01e59.png",
+  "website": "https://www.aisupervision.com",
+  "all_locations": "Mannheim, BW, Germany",
+  "long_description": "We make the operating system to track, manage and improve production in factories with many workers. We automate what the best supervisors would do if they watched everything that’s happening inside your factory.",
+  "one_liner": "The operating system for factory production lines",
+  "team_size": 13,
+  "industry": "Industrials",
+  "subindustry": "Industrials -> Manufacturing and Robotics",
+  "launched_at": 1645099380,
+  "tags": [
+    "Manufacturing",
+    "Industrial"
+  ],
+  "tags_highlighted": [],
+  "top_company": false,
+  "isHiring": false,
+  "nonprofit": false,
+  "batch": "Winter 2022",
+  "status": "Inactive",
+  "industries": [
+    "Industrials",
+    "Manufacturing and Robotics"
+  ],
+  "regions": [
+    "Germany",
+    "Europe",
+    "Remote",
+    "Partly Remote"
+  ],
+  "stage": "Early",
+  "partners": "Tom",
+  "app_video_public": true,
+  "demo_day_video_public": false,
+  "app_answers": [
+    {
+      "question": "Describe what your company does in 50 characters or less.\n",
+      "answer": "Manage production in factories with many humans"
+    },
+    {
+      "question": "How long have each of you been working on this? How much of that has been full-time? Please explain.\n",
+      "answer": "We have started working on this project in September 2020 and originally intended to use computer vision to count pallets produced in these factories. \r\n\r\nWe realized this was not feasible because of GDPR and replaced cameras with RFID for counting productivity. We also realized there was a much bigger opportunity to become a platform for managing the entire production process (especially when there are many humans doing the work) and pivoted into the complete production management platform which we sell now.\r\n\r\nWe worked on it part time (~30 hours per week) from September 2020 to June 2021 and have both been full time since then."
+    },
+    {
+      "question": "What is your company going to make? Please describe your product and what it does or will do.\n",
+      "answer": "We have built a platform to track, manage and improve each step of the industrial production process for factories that are human labour intensive.\r\n\r\nWe developed touchscreen devices installed at each work area on the factory floor. Workers use RFID tags and touchscreens to create data events for when each unit is produced and when there are downtimes. Factory managers get real-time notifications of downtimes and when productivity is lower than expected so they can quickly act to improve productivity.\r\n\r\nOur platform creates structured data around each step of the production process:\r\n* receiving raw materials and completing preparation checklists \r\n* sending work to a workstation and monitoring its progress\r\n* capturing quality control photographs (with automated AI inspection)\r\n* confirming output counts\r\n* generating invoices \r\n* clients can log in to view progress and quality control photographs\r\n\r\nThere are several stakeholders (worker, foreman, manager, external labour company, end client) and each has their own dashboard, automated alerts and data permissions. We create a history of every action taken on an order and enable the stakeholders to communicate in a single place with per-second manhours measurements per unit and detailed downtime data providing context. \r\n\r\nCommunication between stakeholders is especially complicated and messy without our platform when the workers in the factory are contracted from an external labour provider as is the case in surprisingly many factories.\r\n\r\nWe have also developed a novel computer vision inspection system that is currently being piloted to generate per-unit quality metrics and generate a visual audit trail of each unit produced."
+    }
+  ],
+  "question_answers": null,
+  "url": "https://www.ycombinator.com/companies/aisupervision",
+  "api": "https://devasheeshg.github.io/yc-api/batches/winter-2022/aisupervision.json",
+  "year_founded": 2021,
+  "city": "Mannheim",
+  "country": "DE",
+  "linkedin_url": "https://www.linkedin.com/company/aisupervision/",
+  "x_url": "https://twitter.com/aisupervision",
+  "fb_url": null,
+  "cb_url": null,
+  "github_url": null,
+  "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/9ef38ec95af8ac6ef83269792c5ba62d68d01e59.png",
+  "app_video_url": "https://bookface-images.s3.us-west-2.amazonaws.com/bf-public_profile/26309/app_video.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAGKT6ZZKS%2F20261226%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261226T034121Z&X-Amz-Expires=60&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELv%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIEMWGYsjhCpEKU0nW5ThkuOl6MtKiPv1NTBGHO3Yp97mAiEA7aiLYXI2Ec3xaDasZlsmj17UonVPbuTfL11nm0pZzyUq%2FQMIhP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDEyVfN%2BW7NZf0CF8KyrRAwdiqM4948YAONEXfruOmv8gxCrYqQPnWjCjDg%2Bt158ESiDU5Ypf6T4ZjLxfUO1JK6fpcDEpkCL3YbF1s5I1dpjczmt2XTzhar37ablkCC8%2F0oJusXH13rT0nc0ZpHSOWuc%2FtoLzAZmEak%2BcJUgGq6T%2Bjnlr1JLc0AFsHvpQfixH0xyYwB3GEOLH4vukFU5%2F4tPMIb6UGV0vye32MWSIMM2%2F1u3scQcKkR3TznVhOgAlX9YOVZhJ2%2FjkwTjw9HjdKfHpMV3n1obR4bBrl1BIRsPad2XBRDeXsUdpNtdU6Mg6h1nYUifHtjgoaiqxlJzOyZhDO03xxWz1IJB%2BQPvS9ERLvoeng8kCtLkYhN5shuEQUuBzImlN6yPULU9hTeSvJGudXlLbK2EINhC2X0RPROFMJBc1rNZlE2OM1wIaxJydfeeaNVdPP38O8zpWMQQ832t5apJrM3HoKdx5XBsnMCs2bY%2B%2B2uTU6AGAF%2Fbst8vP2fn9T9ANb4U3Nx9zFNxns185KstEVfNmOjgT2g1ovL6K6T4aZsILTOhc9X9pP83jZaUeJ2gJyvqyebgp0jqtKhASIdQ2LuA%2FEZRWQeUUTqzp9uJsKwHievZRLIjvINvIyjCP2rzZBjqWAbMM7CvBp0GewFwMZlI0co58gyFFbmV%2FV8AKakL6vJDOu3eFGtkjkI7SEWo8mJ7il3cD%2BzN96srcRyn4FrNLmuwpbxKthm3YEGr7z9vokctwNkcPXl9%2BDd3c6pIwSg9hcvgRoEe%2By%2FkA5RgBWPkFq3gSS9gb7hy6fTyNfb16dvmK0WEPGKzjNuAowt2o%2BGR%2BTM2s76j%2FsA%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=77b59d9a7de9c8ff52ab02dbe939ff73d9e850f8fc9c2c2e8eade52be1a53a16",
+  "dday_video_url": null,
+  "company_photos": [],
+  "primary_partner": {
+    "name": "Tom Blomfield",
+    "url": "https://www.ycombinator.com/people/tom-blomfield"
+  },
+  "founders": [
+    {
+      "user_id": 868902,
+      "full_name": "Sascha Lang",
+      "title": "Founder",
+      "founder_bio": "Co-founder and CEO of AiSupervision. Industrial engineer and hater of redundant work processes. 15+ years of experience working in factories and on production sites as a project and sales manager. ",
+      "is_active": false,
+      "linkedin_url": "https://www.linkedin.com/in/sascha-lang-b3368ab5/",
+      "x_url": "https://twitter.com/sascha_ai",
+      "avatar_thumb_url": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8859bd082c0d6e13ff3a7ca28d697c9ad2272c78.jpg"
+    }
+  ],
+  "jobs": [],
+  "news": [],
+  "launches": []
+}

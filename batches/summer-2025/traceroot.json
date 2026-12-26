@@ -1,0 +1,169 @@
+{
+  "id": 30610,
+  "name": "traceroot",
+  "slug": "traceroot",
+  "former_names": [
+    "TraceRoot.ai",
+    "TraceRoot.AI",
+    "traceroot.ai"
+  ],
+  "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2b960cd1912da7a2d242a9f8b16360d7fac3bed4.png",
+  "website": "https://traceroot.ai",
+  "all_locations": "San Francisco, CA, USA",
+  "long_description": "Open source braintrust alternative. Find the patterns in your agent's production issues. Ship verified fixes with your coding agent.",
+  "one_liner": "The open-source platform that continuously improves your ai agents",
+  "team_size": 4,
+  "industry": "B2B",
+  "subindustry": "B2B -> Engineering, Product and Design",
+  "launched_at": 1753318246,
+  "tags": [
+    "Developer Tools",
+    "Open Source",
+    "Infrastructure",
+    "AI"
+  ],
+  "tags_highlighted": [],
+  "top_company": false,
+  "isHiring": true,
+  "nonprofit": false,
+  "batch": "Summer 2025",
+  "status": "Active",
+  "industries": [
+    "B2B",
+    "Engineering, Product and Design"
+  ],
+  "regions": [
+    "United States of America",
+    "America / Canada",
+    "Remote",
+    "Partly Remote"
+  ],
+  "stage": "Early",
+  "partners": "Jon",
+  "app_video_public": false,
+  "demo_day_video_public": false,
+  "app_answers": null,
+  "question_answers": null,
+  "url": "https://www.ycombinator.com/companies/traceroot",
+  "api": "https://devasheeshg.github.io/yc-api/batches/summer-2025/traceroot.json",
+  "year_founded": 2025,
+  "city": "San Francisco",
+  "country": "US",
+  "linkedin_url": "https://www.linkedin.com/company/traceroot-ai",
+  "x_url": "https://x.com/TracerootAI",
+  "fb_url": null,
+  "cb_url": "https://www.crunchbase.com/organization/traceroot",
+  "github_url": null,
+  "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/2b960cd1912da7a2d242a9f8b16360d7fac3bed4.png",
+  "app_video_url": null,
+  "dday_video_url": null,
+  "company_photos": [],
+  "primary_partner": {
+    "name": "Jon Xu",
+    "url": "https://www.ycombinator.com/people/jon-xu"
+  },
+  "founders": [
+    {
+      "user_id": 2543076,
+      "full_name": "Xinwei He",
+      "title": "Founder/CEO",
+      "founder_bio": "Founder at traceroot.ai\nex-Founding engineer at kumo.ai (acquired by Nvidia)\nex-Meta Researcher\nStanford MSCS",
+      "is_active": true,
+      "linkedin_url": "https://www.linkedin.com/in/xinwei-he-586512134/",
+      "x_url": "https://x.com/xinwei_97",
+      "avatar_thumb_url": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1eae779e9c1f7189e53a1571f16176084a99ea06.jpg"
+    }
+  ],
+  "jobs": [
+    {
+      "id": 84777,
+      "title": "Founding Engineer",
+      "url": "https://www.ycombinator.com/companies/traceroot/jobs/xLdkDw5-founding-engineer",
+      "location": "San Francisco, CA, US",
+      "type": "Full-time",
+      "role": "Engineering",
+      "role_type": "Full stack",
+      "salary_range": "$120K - $220K",
+      "equity_range": "0.50% - 2.00%",
+      "experience": "3+ years",
+      "visa": "Will sponsor",
+      "skills": [
+        "Node.js",
+        "Python",
+        "React",
+        "TypeScript"
+      ]
+    },
+    {
+      "id": 86084,
+      "title": "Software Engineering Intern",
+      "url": "https://www.ycombinator.com/companies/traceroot/jobs/RCbNRRq-software-engineering-intern",
+      "location": "San Francisco, CA, US / Remote",
+      "type": "Internship",
+      "role": "Engineering",
+      "role_type": "Full stack",
+      "salary_range": "$4K - $8K / monthly",
+      "equity_range": "",
+      "experience": null,
+      "visa": "Will sponsor",
+      "skills": [
+        "Node.js",
+        "Python",
+        "React",
+        "TypeScript"
+      ]
+    },
+    {
+      "id": 103799,
+      "title": "Founding GTM",
+      "url": "https://www.ycombinator.com/companies/traceroot/jobs/9JpJdnw-founding-gtm",
+      "location": "San Francisco, CA, US",
+      "type": "Full-time",
+      "role": "Sales",
+      "role_type": null,
+      "salary_range": "$100K - $140K",
+      "equity_range": "0.25% - 1.00%",
+      "experience": "1+ years",
+      "visa": "Will sponsor",
+      "skills": [
+        "Python",
+        "SQL",
+        "Data Analytics",
+        "Growth design",
+        "Marketing design"
+      ]
+    },
+    {
+      "id": 105076,
+      "title": "Developer Marketing Intern",
+      "url": "https://www.ycombinator.com/companies/traceroot/jobs/dk1ep2K-developer-marketing-intern",
+      "location": "San Francisco, CA, US / Remote (US; CA)",
+      "type": "Internship",
+      "role": "Marketing",
+      "role_type": null,
+      "salary_range": "$4K - $6K / monthly",
+      "equity_range": "",
+      "experience": null,
+      "visa": "Will sponsor",
+      "skills": [
+        "Python",
+        "SQL",
+        "Data Analytics",
+        "Growth design",
+        "Marketing design"
+      ]
+    }
+  ],
+  "news": [],
+  "launches": [
+    {
+      "id": 92809,
+      "title": "traceroot: the open-source platform that continuously improves your ai agents.",
+      "tagline": "Find patterns in your agent’s production failures. Ship verified fixes with your coding agent.",
+      "body": "## TL;DR\n\ntraceroot is an open-source platform for improving AI agents. It groups recurring failures across production traces so you can investigate them with your coding agent and test fixes with offline evals.\n\nSay your agent calls the same tool five times before giving the right answer. If you only check the final answer, that run looks fine. How often does it happen, what does it cost, and can you cut the extra calls without hurting accuracy?\n\n<https://youtu.be/QEU9xy8rpdM>\n\n## How it works\n\n1. **Trace.** Inspect each model and tool call, including its inputs, outputs, latency, and cost.\n2. **Detect.** Define what to flag, like repeated calls to the same tool with identical inputs.\n3. **Investigate.** traceroot groups similar findings into signals. Use the traceroot CLI with Claude Code or Codex to inspect the affected runs and make a fix in your repo.\n4. **Verify.** Run offline evals on the same examples before and after the change. Check whether your agent makes fewer calls and still gets the answers right.\n\n## Get started\n\nUse [traceroot Cloud](https://app.traceroot.ai/) or self-host. To trace your first run, start in your project directory:\n\n`npx -y traceroot-cli@latest setup`\n\n[Website](https://traceroot.ai/) · [GitHub](https://github.com/traceroot-ai/traceroot) · [Setup guide](https://traceroot.ai/docs/tracing/get-started)\n\n## Our ask\n\n* If you find traceroot useful, a [star on GitHub](https://github.com/traceroot-ai/traceroot) would mean a lot\\~\n* Want to try traceroot or build evals and benchmarks for your agent for further improvement? [Let’s chat](https://cal.com/traceroot/30min)!\n* Know a team working on this? We’d love an intro!",
+      "url": "https://www.ycombinator.com/launches/O8v-traceroot-the-open-source-platform-that-continuously-improves-your-ai-agents",
+      "votes": 27,
+      "created_at": "2025-08-07T06:27:04.705Z"
+    }
+  ]
+}

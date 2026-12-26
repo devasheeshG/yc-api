@@ -1,0 +1,96 @@
+{
+  "id": 31261,
+  "name": "Control Seat",
+  "slug": "control-seat",
+  "former_names": [
+    "C42"
+  ],
+  "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c9fbf6b23216653c383d7f0caea2def1b673a3a5.png",
+  "website": "https://www.controlseat.com",
+  "all_locations": "San Francisco, CA, USA",
+  "long_description": "Control Seat helps maintenance teams at factories and utilities spot early signs of equipment failure and plan repairs before a breakdown.\r\n\r\nWe analyze data your plant already collects from PLCs, SCADA systems, and historians. For machines that need more coverage, our wireless sensors measure vibration, ultrasound, and temperature. You can use either source on its own or combine them.\r\n\r\nFor example, a pump might vibrate more because it’s working harder or because a bearing is wearing out. Our AI compares vibration with operating conditions like speed and flow to help tell the difference. Each alert shows the readings behind it, the likely cause, and what to inspect next.",
+  "one_liner": "Predictive maintenance on your plant data and sensors.",
+  "team_size": 2,
+  "industry": "Industrials",
+  "subindustry": "Industrials",
+  "launched_at": 1777448165,
+  "tags": [
+    "Machine Learning",
+    "IoT",
+    "Manufacturing",
+    "Monitoring",
+    "Industrial"
+  ],
+  "tags_highlighted": [],
+  "top_company": false,
+  "isHiring": false,
+  "nonprofit": false,
+  "batch": "Summer 2026",
+  "status": "Active",
+  "industries": [
+    "Industrials"
+  ],
+  "regions": [
+    "United States of America",
+    "America / Canada"
+  ],
+  "stage": "Early",
+  "partners": "Jared",
+  "app_video_public": false,
+  "demo_day_video_public": false,
+  "app_answers": null,
+  "question_answers": null,
+  "url": "https://www.ycombinator.com/companies/control-seat",
+  "api": "https://devasheeshg.github.io/yc-api/batches/summer-2026/control-seat.json",
+  "year_founded": 2025,
+  "city": "San Francisco",
+  "country": "US",
+  "linkedin_url": "https://www.linkedin.com/company/control-seat",
+  "x_url": "",
+  "fb_url": null,
+  "cb_url": null,
+  "github_url": null,
+  "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/c9fbf6b23216653c383d7f0caea2def1b673a3a5.png",
+  "app_video_url": null,
+  "dday_video_url": null,
+  "company_photos": [],
+  "primary_partner": {
+    "name": "Jared Friedman",
+    "url": "https://www.ycombinator.com/people/jared-friedman"
+  },
+  "founders": [
+    {
+      "user_id": 3064044,
+      "full_name": "Warren Shepard",
+      "title": "Founder/CEO",
+      "founder_bio": "Building a modern SCADA system to control and monitor factory hardware and replace legacy systems. Previously at Dartmouth ('26), SpaceX (Starlink), and Microsoft (security).",
+      "is_active": true,
+      "linkedin_url": "https://www.linkedin.com/in/warren-shepard-493a37201/",
+      "x_url": "https://x.com/warrren_shepard",
+      "avatar_thumb_url": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ff41fa222f3fc3b27bd9e580e1dee71f5754722d.jpg"
+    },
+    {
+      "user_id": 3132492,
+      "full_name": "Jack Grodnick",
+      "title": "Founder/CTO",
+      "founder_bio": "Building Control Seat, the AI-native controls and monitoring stack for industry. We help industrial teams connect plant systems, understand what changed, catch problems earlier, and run operations with fewer surprises. On leave from Dartmouth. Previously at Tesla, SpaceX, and Amazon.",
+      "is_active": true,
+      "linkedin_url": "https://www.linkedin.com/in/jack-grodnick/",
+      "x_url": "",
+      "avatar_thumb_url": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b49172bc391f2b19dcde4aff68ff061ccd456a44.jpg"
+    }
+  ],
+  "jobs": [],
+  "news": [],
+  "launches": [
+    {
+      "id": 104972,
+      "title": "Control Seat helps factories catch equipment faults early",
+      "tagline": "Predictive maintenance with your existing plant data, wireless sensors, or both.",
+      "body": "Hi, we’re Jack and Warren, the founders of Control Seat. We built Control Seat to help maintenance teams spot problems early enough to plan repairs.\n\n**A pump starts vibrating more than usual. Is the bearing wearing out, or is the pump just working harder?**\n\nA vibration alarm alone can’t tell you. Control Seat compares the pump’s readings with how it normally runs at a similar speed and load. If the pattern points to bearing wear, the alert shows your crew what changed, why it matters, and what to inspect at the next safe stop.\n\n**Start with the data you have**\n\nOur software can analyze the readings your plant already collects from PLCs, SCADA systems, and historians. If a machine needs more coverage, our wireless sensors measure vibration, ultrasound, and temperature. They can also work on their own.\n\n[Take a product tour](https://controlseat.com/) to see how a maintenance team investigates a pump alert. If you have a machine that keeps stopping production, [book a demo](https://calendly.com/d/cynm-ct8-965/control-seat) and we’ll walk through what we’d monitor.",
+      "url": "https://www.ycombinator.com/launches/RJ6-control-seat-helps-factories-catch-equipment-faults-early",
+      "votes": 4,
+      "created_at": "2026-07-09T14:31:33.522Z"
+    }
+  ]
+}
