@@ -1,0 +1,163 @@
+{
+  "id": 30054,
+  "name": "CTGT",
+  "slug": "ctgt",
+  "former_names": [],
+  "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/bcc702434416a96306d0394fd2a0226a38a87e98.png",
+  "website": "https://www.ctgt.ai/",
+  "all_locations": "San Francisco, CA, USA",
+  "long_description": "CTGT is an applied interpretability lab in San Francisco. We study what happens inside AI models and how they behave once deployed. Our product, the Policy Engine, enforces a company's own written rules on what its AI says and does.\r\n\r\nOur research is at https://www.ctgt.ai/research. We isolated the internal features tied to censorship in a distilled DeepSeek-R1 model and adjusted them at inference time, without retraining. LineageEval, covered by Semafor and The Washington Post, tested whether a model passes its political censorship to a student trained on its outputs. Concordance, our open-source tool covered by VentureBeat, traces why an AI pipeline gives different results from the same document. Our work on self-distillation for financial reasoning was a poster presentation at ICAIF 2026. We also organize LatentArena, an official IEEE SaTML 2027 competition where entrants try to get past safety monitors that read a model's internal representations.\r\n\r\nCTGT is backed by Gradient (Google's AI fund), General Catalyst and Y Combinator, with angels including François Chollet, Paul Graham and Mike Knoop. ",
+  "one_liner": "Applied interpretability lab for AI that has to follow rules",
+  "team_size": 10,
+  "industry": "B2B",
+  "subindustry": "B2B -> Infrastructure",
+  "launched_at": 1730040950,
+  "tags": [
+    "B2B",
+    "Enterprise",
+    "AI"
+  ],
+  "tags_highlighted": [],
+  "top_company": false,
+  "isHiring": true,
+  "nonprofit": false,
+  "batch": "Fall 2024",
+  "status": "Active",
+  "industries": [
+    "B2B",
+    "Infrastructure"
+  ],
+  "regions": [
+    "United States of America",
+    "America / Canada"
+  ],
+  "stage": "Early",
+  "partners": "Unspecified",
+  "app_video_public": false,
+  "demo_day_video_public": false,
+  "app_answers": null,
+  "question_answers": null,
+  "url": "https://www.ycombinator.com/companies/ctgt",
+  "api": "https://devasheeshg.github.io/yc-api/batches/fall-2024/ctgt.json",
+  "year_founded": 2024,
+  "city": "San Francisco",
+  "country": "US",
+  "linkedin_url": "https://www.linkedin.com/company/ctgt/",
+  "x_url": "https://twitter.com/CTGTInc",
+  "fb_url": null,
+  "cb_url": null,
+  "github_url": null,
+  "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/bcc702434416a96306d0394fd2a0226a38a87e98.png",
+  "app_video_url": null,
+  "dday_video_url": null,
+  "company_photos": [
+    "https://bookface-images.s3.us-west-2.amazonaws.com/attachments/f7f4e3aefbba2ecacd100d0f59d3a409d1ef9234.png"
+  ],
+  "primary_partner": null,
+  "founders": [
+    {
+      "user_id": 509591,
+      "full_name": "Cyril Gorlla",
+      "title": "Founder/CEO",
+      "founder_bio": "Cyril left his research at Stanford and UC San Diego to found CTGT. At UC San Diego he held the Endowed Chair's Fellowship and studied under Mikhail Belkin, and his work on efficient, interpretable AI was presented at ICLR. He co-organizes LatentArena, an official competition at IEEE SaTML 2027.",
+      "is_active": true,
+      "linkedin_url": "https://linkedin.com/in/cyrilgorlla",
+      "x_url": "https://twitter.com/cyrilgorlla",
+      "avatar_thumb_url": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/43228029e306121385b2987128f3cb1f01f03dc1.jpg"
+    }
+  ],
+  "jobs": [
+    {
+      "id": 92244,
+      "title": "Senior Applied Machine Learning Engineer",
+      "url": "https://www.ycombinator.com/companies/ctgt/jobs/QbKf46B-senior-applied-machine-learning-engineer",
+      "location": "San Francisco, CA, US",
+      "type": "Full-time",
+      "role": "Engineering",
+      "role_type": "Machine learning",
+      "salary_range": "$175K - $250K",
+      "equity_range": "0.50% - 1.00%",
+      "experience": "1+ years",
+      "visa": "Will sponsor",
+      "skills": []
+    },
+    {
+      "id": 93803,
+      "title": "Senior Software Engineer",
+      "url": "https://www.ycombinator.com/companies/ctgt/jobs/ZmmLekJ-senior-software-engineer",
+      "location": "San Francisco, CA, US",
+      "type": "Full-time",
+      "role": "Engineering",
+      "role_type": "Backend",
+      "salary_range": "$175K - $250K",
+      "equity_range": "0.50% - 1.00%",
+      "experience": "3+ years",
+      "visa": "Will sponsor",
+      "skills": []
+    },
+    {
+      "id": 97519,
+      "title": "Software Engineering Intern (Summer 2027)",
+      "url": "https://www.ycombinator.com/companies/ctgt/jobs/b3hTkK4-software-engineering-intern-summer-2027",
+      "location": "San Francisco, CA, US",
+      "type": "Internship",
+      "role": "Engineering",
+      "role_type": "Backend",
+      "salary_range": "$8K - $12K / monthly",
+      "equity_range": "",
+      "experience": null,
+      "visa": "Will sponsor",
+      "skills": []
+    },
+    {
+      "id": 97530,
+      "title": "Research Intern: Interpretability & Reliability (Summer 2027)",
+      "url": "https://www.ycombinator.com/companies/ctgt/jobs/rN5ZtuG-research-intern-interpretability-reliability-summer-2027",
+      "location": "San Francisco, CA, US",
+      "type": "Internship",
+      "role": "Science",
+      "role_type": "Research",
+      "salary_range": "$8K - $12K / monthly",
+      "equity_range": "",
+      "experience": null,
+      "visa": "Will sponsor",
+      "skills": [
+        "Machine Learning",
+        "Deep Learning"
+      ]
+    }
+  ],
+  "news": [
+    {
+      "title": "CTGT releases open source tool Concordance to trace why AI agents make inconsistent decisions | VentureBeat",
+      "url": "https://venturebeat.com/data/ctgt-releases-open-source-tool-concordance-to-trace-why-ai-agents-make-inconsistent-decisions",
+      "date": "Oct 21, 2026"
+    },
+    {
+      "title": "The WPI Conversation: Inside the AI black box - WP Intelligence",
+      "url": "https://wapo.st/4cezNZA",
+      "date": "Aug 26, 2026"
+    },
+    {
+      "title": "Censorship in Chinese AI models can be undone, new research shows | Semafor",
+      "url": "https://www.semafor.com/article/07/29/2026/censorship-in-chinese-ai-models-can-be-undone-new-research-shows",
+      "date": "Jul 29, 2026"
+    },
+    {
+      "title": "Y Combinator Startup CTGT Raises $7 Million From Google's Gradient - Business Insider",
+      "url": "https://www.businessinsider.com/y-combinator-startup-ctgt-raises-seed-funding-round-gradient-ventures-2025-2",
+      "date": "Feb 20, 2025"
+    }
+  ],
+  "launches": [
+    {
+      "id": 85166,
+      "title": "CTGT - Applied interpretability lab for AI that has to follow rules",
+      "tagline": "Enforce your written AI policy on what your AI says and does.",
+      "body": "I'm Cyril, founder of CTGT. Companies write rules for how their AI should behave, then have no way to check that it follows them.\n\nOur Policy Engine reads the policy, extracts each obligation, and checks AI output against it. Every finding cites the clause it came from.\n\nThe product comes out of our research on how models behave, including LineageEval, Concordance and our DeepSeek-R1 work: [ctgt.ai/research](http://ctgt.ai/research).\n\nIf your company has an AI policy and no way to test it, write to [hello@ctgt.ai](mailto:hello@ctgt.ai). We start with a two-week assessment.",
+      "url": "https://www.ycombinator.com/launches/M9e-ctgt-applied-interpretability-lab-for-ai-that-has-to-follow-rules",
+      "votes": 58,
+      "created_at": "2024-10-30T23:08:04.801Z"
+    }
+  ]
+}
